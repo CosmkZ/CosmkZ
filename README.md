@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-    <img src="assets/banner-light.png" alt="CosmkZ — iOS Reverse Engineering · IL2CPP Runtime Tooling" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/CosmkZ/CosmkZ@1dbdbbcbf7f04e2e4b95dc905c20a4f738ebe40d/assets/banner-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/CosmkZ/CosmkZ@1dbdbbcbf7f04e2e4b95dc905c20a4f738ebe40d/assets/banner-light.png">
+    <img src="https://cdn.jsdelivr.net/gh/CosmkZ/CosmkZ@1dbdbbcbf7f04e2e4b95dc905c20a4f738ebe40d/assets/banner-light.png" alt="CosmkZ — iOS Reverse Engineering · IL2CPP Runtime Tooling" width="100%">
   </picture>
 </p>
 
@@ -20,12 +20,12 @@
 ### 02 / Selected Work
 
 <p align="center">
-  <a href="https://github.com/CosmkZ/Il2CppResolver-iOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-il2cpp-dark.png"><img src="assets/card-il2cpp-light.png" width="284" alt="Il2CppResolver-iOS — runtime IL2CPP SDK dumper for iOS and PlayCover"></picture></a>
-  <a href="https://github.com/CosmkZ/PlayCover-dylib-injection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-playcover-dark.png"><img src="assets/card-playcover-light.png" width="284" alt="PlayCover-dylib-injection — PlayCover 4.0.0 with per-app dylib injection"></picture></a>
+  <a href="https://github.com/CosmkZ/Il2CppResolver-iOS"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/CosmkZ/CosmkZ@1dbdbbcbf7f04e2e4b95dc905c20a4f738ebe40d/assets/card-il2cpp-dark.png"><img src="https://cdn.jsdelivr.net/gh/CosmkZ/CosmkZ@1dbdbbcbf7f04e2e4b95dc905c20a4f738ebe40d/assets/card-il2cpp-light.png" width="284" alt="Il2CppResolver-iOS — runtime IL2CPP SDK dumper for iOS and PlayCover"></picture></a>
+  <a href="https://github.com/CosmkZ/PlayCover-dylib-injection"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/CosmkZ/CosmkZ@1dbdbbcbf7f04e2e4b95dc905c20a4f738ebe40d/assets/card-playcover-dark.png"><img src="https://cdn.jsdelivr.net/gh/CosmkZ/CosmkZ@1dbdbbcbf7f04e2e4b95dc905c20a4f738ebe40d/assets/card-playcover-light.png" width="284" alt="PlayCover-dylib-injection — PlayCover 4.0.0 with per-app dylib injection"></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/CosmkZ/Codex-X"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-codex-dark.png"><img src="assets/card-codex-light.png" width="284" alt="Codex-X — visual manager for Codex desktop and CLI"></picture></a>
-  <a href="https://github.com/CosmkZ/MobileDumper-7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mobiledumper-dark.png"><img src="assets/card-mobiledumper-light.png" width="284" alt="MobileDumper-7 — Unreal Engine dumper for iOS and Android"></picture></a>
+  <a href="https://github.com/CosmkZ/Codex-X"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/CosmkZ/CosmkZ@1dbdbbcbf7f04e2e4b95dc905c20a4f738ebe40d/assets/card-codex-dark.png"><img src="https://cdn.jsdelivr.net/gh/CosmkZ/CosmkZ@1dbdbbcbf7f04e2e4b95dc905c20a4f738ebe40d/assets/card-codex-light.png" width="284" alt="Codex-X — visual manager for Codex desktop and CLI"></picture></a>
+  <a href="https://github.com/CosmkZ/MobileDumper-7"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/CosmkZ/CosmkZ@1dbdbbcbf7f04e2e4b95dc905c20a4f738ebe40d/assets/card-mobiledumper-dark.png"><img src="https://cdn.jsdelivr.net/gh/CosmkZ/CosmkZ@1dbdbbcbf7f04e2e4b95dc905c20a4f738ebe40d/assets/card-mobiledumper-light.png" width="284" alt="MobileDumper-7 — Unreal Engine dumper for iOS and Android"></picture></a>
 </p>
 
 ### 03 / Toolbox
